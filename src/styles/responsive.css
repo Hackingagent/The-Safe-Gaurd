@@ -1,0 +1,41 @@
+@media (max-width: 768px) {
+    .container {
+      width: 95%;
+    }
+  
+    .news-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .header-nav {
+      position: fixed;
+      top: 0;
+      left: -100%;
+      width: 80%;
+      height: 100vh;
+      background-color: var(--white);
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      transition: var(--transition);
+      z-index: 100;
+    }
+  
+    .header-nav.active {
+      left: 0;
+    }
+  
+    .menu-toggle {
+      display: block;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .news-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .hero-content h1 {
+      font-size: 2rem;
+    }
+  }
